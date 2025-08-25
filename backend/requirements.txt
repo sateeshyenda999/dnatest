@@ -1,0 +1,6 @@
+flask
+flask-cors
+pennylane
+scikit-learn
+numpy
+pandas
